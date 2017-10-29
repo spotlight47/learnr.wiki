@@ -1,0 +1,2 @@
+Welcome to the learnr wiki!
+We're going to use the research question of understanding activity in American theater "Beyond Broadway" -- i.e. all theater activity in the U.S. outside of the Broadway commercial theater market.
